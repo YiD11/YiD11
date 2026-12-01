@@ -4,7 +4,7 @@
 - expected to graduate in July 2028.
 - 🚶🏻 Experiences \(new to old\):
   - AI Cloud infrastructure internship at a starup
-  - Site Reliability Engineer internship at Meituan
+  - Site Reliability Engineer internship at Meituan MLP
   - Backend software development engineer internship at ByteDance Volcano Engine
   - Bachelor's degree at South China Normal Univerisy (SCNU)
 - 💻 Bullet points:
